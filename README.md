@@ -14,4 +14,16 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/MAITREYA-debug/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/MAITREYA-debug/Leetcode/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/MAITREYA-debug/Leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/MAITREYA-debug/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
