@@ -26,4 +26,16 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/MAITREYA-debug/Leetcode/tree/master/0020-valid-parentheses) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
