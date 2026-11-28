@@ -31,14 +31,17 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 | ------- |
 | [0053-maximum-subarray](https://github.com/MAITREYA-debug/Leetcode/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -47,4 +50,12 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/MAITREYA-debug/Leetcode/tree/master/0053-maximum-subarray) |
+## Two Pointers
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
