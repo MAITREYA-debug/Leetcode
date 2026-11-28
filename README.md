@@ -29,6 +29,7 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/MAITREYA-debug/Leetcode/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -38,4 +39,12 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/MAITREYA-debug/Leetcode/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/MAITREYA-debug/Leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
