@@ -29,6 +29,7 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/MAITREYA-debug/Leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MAITREYA-debug/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/MAITREYA-debug/Leetcode/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
@@ -36,6 +37,7 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/MAITREYA-debug/Leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
