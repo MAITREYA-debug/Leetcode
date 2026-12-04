@@ -34,6 +34,7 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 | [0053-maximum-subarray](https://github.com/MAITREYA-debug/Leetcode/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0643-maximum-average-subarray-i](https://github.com/MAITREYA-debug/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -62,4 +63,8 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/MAITREYA-debug/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
