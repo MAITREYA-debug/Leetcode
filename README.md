@@ -35,6 +35,7 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 | [0217-contains-duplicate](https://github.com/MAITREYA-debug/Leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/MAITREYA-debug/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0643-maximum-average-subarray-i](https://github.com/MAITREYA-debug/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [1266-minimum-time-visiting-all-points](https://github.com/MAITREYA-debug/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 ## Hash Table
 |  |
 | ------- |
@@ -67,4 +68,12 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/MAITREYA-debug/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+## Math
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/MAITREYA-debug/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/MAITREYA-debug/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
